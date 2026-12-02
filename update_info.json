@@ -1,8 +1,8 @@
 {
-  "version": "1.0.35",
-  "release_date": "2026-11-25",
-  "download_url": "https://github.com/Kim-Youngpil/Church-Release/releases/download/v1.0.35/Ariul_v1.0.35.zip",
-  "checksum_sha256": "704d9df5979603de5b24737a336363ba4fe4256d6fe29b08bed2bb4ddb38f1d7",
-  "description": "1. [기능] 프린트 양식 편집기·영수증 미리보기 오프라인 로컬 에셋(CKEditor/x-spreadsheet) 번들링, 소스/웹 토글 및 인플레이스 Undo/Redo 지원\n2. [수정] 기초 코드·재정 코드 동적 콤보 옵션 즉시 반영 및 예산 계획/롤링 포캐스트 지연 로딩 테이블 자동 적재 보강\n3. [수정] 테이블/트리 헤더 정렬·리사이즈 영역 분리, 손상된 QHeaderView 상태(*_col_state/*_header_state) 선검증 폐기 및 DB 워커 안전 취소 처리",
+  "version": "1.0.36",
+  "release_date": "2026-12-02",
+  "download_url": "https://github.com/Kim-Youngpil/Church-Release/releases/download/v1.0.36/Ariul_v1.0.36.zip",
+  "checksum_sha256": "43dbfd811e70f75bfec984cadd393ba3ac372344e7c0a626f1b1b37a36160272",
+  "description": "1. [기능] Table 및 Tree List View 셀 아이콘 모양별 필터 기능 추가\n2. [기능] '정기 지출 정보' '헌금종류(목)' 연동 일원화 및 '재정 수입'/'재정 지출' 아이콘·양방향 이동 메뉴 추가\n3. [기능] '재정 코드' [목]명 수정 시 연관 내역 선택적 일괄 동기화 및 Undo/Redo 지원\n4. [수정] '정기 지출 정보' 틀고정·주기 전환·표시행 페이지 분할 및 '재정 결산' 표시행 선택 유지 수정",
   "mandatory": false
 }
