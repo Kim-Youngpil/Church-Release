@@ -1,8 +1,8 @@
 {
-  "version": "1.0.36",
-  "release_date": "2026-12-02",
-  "download_url": "https://github.com/Kim-Youngpil/Church-Release/releases/download/v1.0.36/Ariul_v1.0.36.zip",
-  "checksum_sha256": "43dbfd811e70f75bfec984cadd393ba3ac372344e7c0a626f1b1b37a36160272",
-  "description": "1. [기능] Table 및 Tree List View 셀 아이콘 모양별 필터 기능 추가\n2. [기능] '정기 지출 정보' '헌금종류(목)' 연동 일원화 및 '재정 수입'/'재정 지출' 아이콘·양방향 이동 메뉴 추가\n3. [기능] '재정 코드' [목]명 수정 시 연관 내역 선택적 일괄 동기화 및 Undo/Redo 지원\n4. [수정] '정기 지출 정보' 틀고정·주기 전환·표시행 페이지 분할 및 '재정 결산' 표시행 선택 유지 수정",
+  "version": "1.0.37",
+  "release_date": "2026-12-07",
+  "download_url": "https://github.com/Kim-Youngpil/Church-Release/releases/download/v1.0.37/Ariul_v1.0.37.zip",
+  "checksum_sha256": "015afa490700f0e3778396eebb92481c22aa1de05ae9b53bea99d22e1052bf37",
+  "description": "결산 연도별 공통 컬럼 통일, 차입금/정기지출/선교 트렌드 개선 및 예산 연도 저장 수정",
   "mandatory": false
 }
