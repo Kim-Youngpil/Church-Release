@@ -1,8 +1,8 @@
 {
-  "version": "1.0.38",
-  "release_date": "2026-12-09",
-  "download_url": "https://github.com/Kim-Youngpil/Church-Release/releases/download/v1.0.38/Ariul_v1.0.38.zip",
-  "checksum_sha256": "a66066517fe7245906a7cdbfae3c2125b0a68a4b90bfd0c672d4c1178ba1417b",
-  "description": "내장 도움말(F1) 및 상세 매뉴얼/캡처 이미지 구축, DB 무결성·역동기화·백업/복구 개선, N+1 및 선버스트 캐시 최적화, AST 정적 품질 게이트 확대 (115개 테스트 통과)",
+  "version": "1.0.39",
+  "release_date": "2026-12-11",
+  "download_url": "https://github.com/Kim-Youngpil/Church-Release/releases/download/v1.0.39/Ariul_v1.0.39.zip",
+  "checksum_sha256": "cad2fc83451cf84bccda5384dcc9452ddf0b981c2f34eaa84e9fdbc0f9b585e6",
+  "description": "UI/모델/로직 전 계층 Raw SQL 리포지토리 이관 및 AST 게이트 확대, DB 무결성·스레드 안전성·인덱스 보강, QSettings 디바운스·정기지출 재정지출(목) 자동 반영·주간 매칭 점검 보완, 테이블 직접 입력 인라인 자동완성 및 WebEngine 소멸 안정화 (121개 테스트 통과)",
   "mandatory": false
 }
