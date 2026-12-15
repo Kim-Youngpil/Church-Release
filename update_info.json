@@ -1,8 +1,8 @@
 {
-  "version": "1.0.39",
-  "release_date": "2026-12-11",
-  "download_url": "https://github.com/Kim-Youngpil/Church-Release/releases/download/v1.0.39/Ariul_v1.0.39.zip",
-  "checksum_sha256": "cad2fc83451cf84bccda5384dcc9452ddf0b981c2f34eaa84e9fdbc0f9b585e6",
-  "description": "UI/모델/로직 전 계층 Raw SQL 리포지토리 이관 및 AST 게이트 확대, DB 무결성·스레드 안전성·인덱스 보강, QSettings 디바운스·정기지출 재정지출(목) 자동 반영·주간 매칭 점검 보완, 테이블 직접 입력 인라인 자동완성 및 WebEngine 소멸 안정화 (121개 테스트 통과)",
+  "version": "1.0.40",
+  "release_date": "2026-12-15",
+  "download_url": "https://github.com/Kim-Youngpil/Church-Release/releases/download/v1.0.40/Ariul_v1.0.40.zip",
+  "checksum_sha256": "3ee33716de06def655383a885777c563166af31c0e47f34d059b45db0427368e",
+  "description": "1. 차입금 정보 주간/월간 주기 및 재정 지출 연결 창(항목 기본 필터, 성명 매칭, 적요 일치 자동 연결, 숨김 합계 표시) 통일\n2. 정기지출 해제 셀 재적용 가능 수정 및 M/W 기간 배지 통일\n3. Ctrl+휠 확대/축소, 아이콘 필터 초기화 이동, _q_titlebar/테스트 세션 종료 안정화 (131개 테스트 통과)",
   "mandatory": false
 }
